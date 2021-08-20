@@ -1,4 +1,5 @@
 # Programación Orientada a Objetos
+### O POO para los amigos
 
 Es un estilo de organizar las variables y funciones en abstracciones llamadas clases. Estas encapsulan atributos y funcionalidades que reflejan el compartamiento y características de objetos físicos del mundo real.
 
